@@ -6,7 +6,8 @@
 .vQ0w7 /*message preview*/,
 
 /* updated wa version (v2.3000.xx) */
-div.xjbqb8w.x1iyjqo2.x1f6kntn.x1fc57z9.x6ikm8r.x10wlt62.x1yc453h.xlyipyv.xuxw1ft.xo1l8bm /*message preview*/
+div.xjbqb8w.x1iyjqo2.x1f6kntn.x1fc57z9.x6ikm8r.x10wlt62.x1yc453h.xlyipyv.xuxw1ft.xo1l8bm /*message preview*/,
+div[data-testid="cell-frame-container"] span[data-testid="last-msg-status"] /* message preview in message, archived, locked and search list */
 {
   filter: blur(var(--msp-blur)) grayscale(1);
   transition-delay: 0s;
@@ -16,7 +17,8 @@ div.xjbqb8w.x1iyjqo2.x1f6kntn.x1fc57z9.x6ikm8r.x10wlt62.x1yc453h.xlyipyv.xuxw1ft
 .vQ0w7:hover /*message preview*/,
 
 /* updated wa version (v2.3000.xx) */
-div.xjbqb8w.x1iyjqo2.x1f6kntn.x1fc57z9.x6ikm8r.x10wlt62.x1yc453h.xlyipyv.xuxw1ft.xo1l8bm:hover /*message preview*/
+div.xjbqb8w.x1iyjqo2.x1f6kntn.x1fc57z9.x6ikm8r.x10wlt62.x1yc453h.xlyipyv.xuxw1ft.xo1l8bm:hover /*message preview*/,
+div[data-testid="cell-frame-container"] span[data-testid="last-msg-status"]:hover /* message preview in message, archived, locked and search list */
 {
   filter: blur(0) grayscale(0);
   transition-delay: 0.1s;

@@ -91,9 +91,11 @@ body:hover div[data-testid="msg-container"] /* normal message text */,
 
 /* messagesPreview */
 body:hover div.xjbqb8w.x1iyjqo2.x1f6kntn.x1fc57z9.x6ikm8r.x10wlt62.x1yc453h.xlyipyv.xuxw1ft.xo1l8bm /* message preview */,
+body:hover div[data-testid="cell-frame-container"] span[data-testid="last-msg-status"] /* message preview in message, archived, locked and search list */,
 
 /* name */
 body:hover div[role="gridcell"] div.x14ug900.x78zum5.x1iyjqo2.x1jchvi3.xdod15v.x6ikm8r.x10wlt62.x1mzt3pk.x1yc453h.xo1l8bm:not(.x1gslohp) /* user/group name in message list */,
+body:hover div[data-testid="cell-frame-container"] span[dir="auto"][title] /* user/group name in message, archived, locked and search list */,
 body:hover div[role="button"][class=""] ._ak8q:has(*) /* user/group name in details list and popup list */,
 body:hover div[role="dialog"] ._ak8q /* user name in contact popup list */,
 body:hover div[role="dialog"] div.copyable-text /* phone number and business user name in contact popup list */,
@@ -119,6 +121,7 @@ body:hover div._ak1d > div:first-child > div:first-child > :not(:first-child) /*
 
 /* profilePic */
 body:hover div.x78zum5>div.x6s0dn4.x78zum5.x1c4vz4f.x2lah0s.x1y332i5.x18d9i69.xexx8yu.xbmws1g > div /* user/group profile pic in message list */,
+body:hover div[data-testid="cell-frame-container"] div.x1n2onr6.x16ye13r.x5lhr3w /* user/group profile pic in message, archived, locked and search list */,
 body:hover div.x6s0dn4.x78zum5.x1c4vz4f.x2lah0s.x18d9i69.xexx8yu > div /* user/group profile pic in details list and popup list */,
 body:hover div[role="dialog"] ._ak8h /* user/group profile pic in popup list */,
 body:hover header div[role="button"]:first-child div.x1n2onr6.x16ye13r.x5lhr3w /* user/group profile pic at the top of chat panel */,
